@@ -1,0 +1,25 @@
+{
+  "name": "diagnostico-backend",
+  "version": "1.0.0",
+  "description": "Backend API para Asistente de Diagnóstico Automotriz",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^6.0.0",
+    "express-rate-limit": "^6.0.0",
+    "zod": "^3.20.0",
+    "cookie-parser": "^1.4.6",
+    "jsonwebtoken": "^9.0.0",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.2",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^1.6.1"
+  }
+}
